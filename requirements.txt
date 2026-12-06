@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+requests
+ipython
+urllib3
+ipykernel

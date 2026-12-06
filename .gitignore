@@ -1,0 +1,19 @@
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# Python and Jupyter temporary files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local environment variables and credentials
+.env
+.env.*
+!.env.example
