@@ -93,4 +93,4 @@ The evaluation includes three normal scenarios and twelve failure or stress scen
 
 ## Reference
 
-OpenF1 API | Real-time and historical Formula 1 data (2026). <https://openf1.org/docs/>
+OpenF1 API | Real-time and historical Formula 1 data. (2026). <https://openf1.org/docs/>
