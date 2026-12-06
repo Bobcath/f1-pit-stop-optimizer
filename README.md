@@ -74,7 +74,7 @@ Historical records are obtained from the [OpenF1 API](https://openf1.org/docs/),
 
 The first online run requires internet access. Original API responses are stored in `data/` and reused in subsequent runs. Only these OpenF1 records are saved automatically; results and charts are displayed in the notebook.
 
-To repeat the saved example, select **2025**, **Suzuka (Japanese Grand Prix)** and **HAM (Lewis Hamilton)**, using the same settings as the original run. With a complete cache, enable **Offline only (use cached data)** before loading races. If a required record is missing, disable offline mode and download the missing data. Runtime can vary by machine and run.
+To reproduce the saved example, select **2025**, **Austin (United States Grand Prix)** and **HAM (Lewis Hamilton)** using the same advanced settings as the original run. With a complete cache, enable **Offline only (use cached data)** before loading races. If a required record is missing, disable offline mode and download the missing data. Runtime can vary by machine and run.
 
 ## Evaluation
 
