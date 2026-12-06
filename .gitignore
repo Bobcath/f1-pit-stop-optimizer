@@ -1,5 +1,6 @@
-# Local virtual environments
+# Virtual environments
 .venv/
+.venv-*/
 venv/
 env/
 
