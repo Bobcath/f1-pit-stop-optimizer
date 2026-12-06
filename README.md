@@ -1,6 +1,6 @@
 # F1 Pit-Stop Strategy Optimizer
 
-**DS 170 – Introduction to Artificial Intelligence**  
+**In Fulfillment of the Requirement in DS 170 – Introduction to Artificial Intelligence**  
 
 ## Overview
 
